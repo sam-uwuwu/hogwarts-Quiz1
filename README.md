@@ -1,1 +1,2 @@
 # hogwarts-Quiz1
+An interactive Harry Potter-themed quiz application developed during a hackathon. The project was built with the assistance of AI tools to accelerate development and learning. It features multiple-choice questions, score tracking, and an engaging user experience inspired by the Hogwarts universe. This project showcases rapid prototyping, problem-solving, and the effective use of AI-assisted development in a competitive hackathon environment.
